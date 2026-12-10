@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Rescue Bite helps people save money while rescuing good food from waste.">
+    <title>Rescue Bite | Rescue Good Food</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+<body class="rb-home">
+    <header class="site-header site-header--overlay">
+        <nav class="site-nav" aria-label="Main navigation">
+            <a class="site-brand" href="#home"><span class="site-brand__mark" aria-hidden="true">🍴</span><span>Res<span class="site-brand__accent">QBite</span></span></a>
+            <button class="site-menu-button" id="mobile-menu-button" type="button" aria-controls="mobile-menu" aria-expanded="false" aria-label="Open menu">☰</button>
+            <div class="site-nav-links">
+                <a class="site-nav-link" href="#home">Home</a>
+                <a class="site-nav-link" href="#about">About</a>
+                <a class="site-nav-link" href="#how-it-works">How it works</a>
+                <a class="site-nav-link" href="#discover">Menu</a>
+                <a class="site-nav-link" href="#impact">Impact</a>
+                <a class="site-nav-cta" href="#discover">Find food</a>
+            </div>
+        </nav>
+        <nav id="mobile-menu" class="site-mobile-menu hidden" aria-label="Mobile navigation" hidden>
+            <div class="site-mobile-menu__links">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#how-it-works">How it works</a>
+                <a href="#discover">Menu</a>
+                <a href="#impact">Impact</a>
+            </div>
+        </nav>
+    </header>
+
+    <main id="main">
+        <div id="home" data-view>
+<section class="rb-hero">
+    <div class="rb-shell rb-hero__inner">
+        <div class="rb-hero__content">
+            <p class="rb-script rb-script--light">ResQBite — Rescue Good Food</p>
+            <h1>Good food deserves <span>another table.</span></h1>
+            <p class="rb-hero__copy">Affordable meals from local restaurants, rescued before closing time and shared with the people who need them.</p>
+            <div class="rb-actions">
+                <a href="#discover" class="rb-button rb-button--amber">Discover the menu <span>→</span></a>
+                <a href="#how-it-works" class="rb-button rb-button--outline-light">See how it works</a>
+            </div>
+        </div>
+        <div class="rb-hero__note"><span>40–60%</span><small>off selected meals<br>near closing time</small></div>
+    </div>
+</section>
+
+<section id="about" class="rb-section rb-about">
+    <div class="rb-shell rb-about__grid">
+        <div class="food-photo" role="img" aria-label="A bowl of vegetable fried rice"></div>
+        <div class="rb-copy-block">
+            <p class="rb-script">About ResQ Bite <span class="rb-rule"></span></p>
+            <h2>Good food, better <span>purpose.</span></h2>
+            <p>Rescue Bite connects restaurants with students and neighbours looking for affordable meals. Instead of sending safe, unsold food to waste, restaurants can share it near closing time and recover value.</p>
+            <p>Every reservation supports a more affordable food culture and keeps edible meals in the community.</p>
+            <div class="rb-stat-row"><div><strong>40–60%</strong><span>customer savings</span></div><div><strong>100%</strong><span>pay at collection</span></div></div>
+            <a class="rb-button rb-button--amber" href="#discover">Explore the menu <span>→</span></a>
+        </div>
+    </div>
+</section>
+
+<section id="how-it-works" class="rb-section rb-how">
+    <div class="rb-shell">
+        <div class="rb-section-heading"><p class="rb-script">How it works</p><h2>Small actions. <span>Real impact.</span></h2></div>
+        <div class="rb-how__grid">
+            <article><span class="rb-step">01</span><h3>Restaurants share</h3><p>Safe, fresh surplus meals are listed with a clear quantity and pickup window.</p></article>
+            <article><span class="rb-step">02</span><h3>Customers discover</h3><p>Students and neighbours find trusted meals at a price that feels good.</p></article>
+            <article><span class="rb-step">03</span><h3>Food gets rescued</h3><p>Collect before closing, enjoy your meal, and help keep good food out of waste.</p></article>
+        </div>
+    </div>
+</section>
+
+<section id="menu" class="rb-section rb-menu-section">
+    <div class="rb-shell">
+        <div class="rb-section-heading"><p class="rb-script rb-script--amber">Specialities</p><h2>Explore <span>ResQ Bites</span></h2><p>Browse the sample menu for breakfast, lunch and dinner.</p></div>
+        <div class="rb-menu-grid">
+            <article class="rb-menu-column">
+                <header><span class="rb-menu-icon" aria-hidden="true">☼</span><h3>Breakfast</h3><p>Fresh starts, rescued early.</p></header>
+                <a class="rb-menu-item" href="#meal-breakfast">
+                    <span class="rb-menu-item__placeholder" aria-hidden="true">🥪</span>
+                    <span class="rb-menu-item__body"><strong>Egg &amp; Cheese Toast</strong><small>Campus Café</small><em>50% off</em></span>
+                    <b>RM 4.50</b>
+                </a>
+            </article>
+            <article class="rb-menu-column">
+                <header><span class="rb-menu-icon" aria-hidden="true">✦</span><h3>Lunch</h3><p>Good food for less, midday.</p></header>
+                <a class="rb-menu-item" href="#meal-lunch">
+                    <span class="rb-menu-item__placeholder" aria-hidden="true">🍚</span>
+                    <span class="rb-menu-item__body"><strong>Vegetable Fried Rice</strong><small>Green Bowl Kitchen</small><em>50% off</em></span>
+                    <b>RM 6.00</b>
+                </a>
+            </article>
+            <article class="rb-menu-column">
+                <header><span class="rb-menu-icon" aria-hidden="true">☾</span><h3>Dinner</h3><p>Collect before closing time.</p></header>
+                <a class="rb-menu-item" href="#meal-dinner">
+                    <span class="rb-menu-item__placeholder" aria-hidden="true">🍛</span>
+                    <span class="rb-menu-item__body"><strong>Chicken Curry Rice</strong><small>Evening Kitchen</small><em>60% off</em></span>
+                    <b>RM 7.20</b>
+                </a>
+            </article>
+        </div>
+        <div class="rb-centered-action"><a class="rb-button rb-button--amber" href="#discover">View the full menu <span>→</span></a></div>
+    </div>
+</section>
+
+<section class="rb-section rb-testimonials">
+    <div class="rb-shell">
+        <div class="rb-section-heading"><p class="rb-script">Our community says</p><h2>Stories from the <span>project prototype.</span></h2></div>
+        <div class="rb-testimonial-grid">
+            <article class="rb-testimonial-card"><span class="rb-quote-mark" aria-hidden="true">“</span><p>Rescue Bite makes it easy to find a warm, affordable meal after class while knowing I am helping reduce waste.</p><div class="rb-person"><span aria-hidden="true">A</span><div><strong>Aiman Rahman</strong><small>AIU student</small></div></div></article>
+            <article class="rb-testimonial-card is-featured"><span class="rb-quote-mark" aria-hidden="true">“</span><p>We recover value from food that might otherwise be thrown away, and new customers discover our kitchen.</p><div class="rb-person"><span aria-hidden="true">N</span><div><strong>Nadia Karim</strong><small>Restaurant owner</small></div></div></article>
+            <article class="rb-testimonial-card"><span class="rb-quote-mark" aria-hidden="true">“</span><p>The pickup process is simple, the prices are fair, and every collected meal feels like a small win for the community.</p><div class="rb-person"><span aria-hidden="true">D</span><div><strong>Daniel Lim</strong><small>Rescue Bite customer</small></div></div></article>
+        </div>
+    </div>
+</section>
+        </div>
+
+        <section id="discover" class="view rb-shell" data-view hidden>
+            <div class="view-intro">
+                <p class="eyebrow">Affordable meals near you</p>
+                <h1>Food discovery</h1>
+                <p>Explore sample listings from the Rescue Bite menu.</p>
+            </div>
+            <form class="filters" id="food-filters">
+                <label>Search food <input name="query" type="search" placeholder="Food or restaurant"></label>
+                <label>Category <select name="category"><option value="">All categories</option><option value="breakfast">Breakfast</option><option value="lunch">Lunch</option><option value="dinner">Dinner</option></select></label>
+                <label>Sort by <select name="sort"><option value="">Meal time</option><option value="price">Lowest price</option><option value="discount">Highest discount</option></select></label>
+                <label>Discount <select name="discount"><option value="">Any discount</option><option value="40">40% or more</option><option value="50">50% or more</option><option value="60">60% or more</option></select></label>
+                <label>Max price (RM) <input name="price" type="number" min="0" step=".01" placeholder="10.00"></label>
+                <label>Location <input name="location" type="search" placeholder="Food Court"></label>
+                <button class="rb-button rb-button--amber" type="submit">Search</button>
+                <button type="reset">Clear filters</button>
+            </form>
+            <p id="food-results" role="status">3 sample meals</p>
+            <div class="food-grid" id="food-grid">
+                <article class="food-card" data-category="breakfast" data-price="4.50" data-discount="50" data-location="Campus Centre">
+                    <span class="meal-icon" aria-hidden="true">🥪</span>
+                    <h2><a href="#meal-breakfast">Egg &amp; Cheese Toast</a></h2>
+                    <p>Campus Café · Breakfast<br>Campus Centre · 8:30–9:30 AM</p>
+                    <strong>RM 4.50 · 50% off</strong>
+                </article>
+<article class="food-card" data-category="lunch" data-price="6.00" data-discount="50" data-location="Food Court">
+                    <span class="meal-icon" aria-hidden="true">🍚</span>
+                    <h2><a href="#meal-lunch">Vegetable Fried Rice</a></h2>
+                    <p>Green Bowl Kitchen · Lunch<br>Food Court · 1:30–2:30 PM</p>
+                    <strong>RM 6.00 · 50% off</strong>
+                </article>
+<article class="food-card" data-category="dinner" data-price="7.20" data-discount="60" data-location="Main Street">
+                    <span class="meal-icon" aria-hidden="true">🍛</span>
+                    <h2><a href="#meal-dinner">Chicken Curry Rice</a></h2>
+                    <p>Evening Kitchen · Dinner<br>Main Street · 7:00–8:00 PM</p>
+                    <strong>RM 7.20 · 60% off</strong>
+                </article>
+            </div>
+        </section>
+
+        <section id="meal-breakfast" class="view rb-shell" data-view hidden>
+            <a class="back-link" href="#discover">← Back to menu</a>
+            <div class="detail-grid">
+                <div class="meal-art" aria-hidden="true">🥪</div>
+                <div>
+                    <p class="eyebrow">Campus Café · Sample meal</p>
+                    <h1>Egg &amp; Cheese Toast</h1>
+                    <p>Toasted bread with egg and melted cheese.</p>
+                    <p class="price"><del>RM 9.00</del> RM 4.50 · 50% off</p>
+                    <dl><div><dt>Pickup</dt><dd>8:30–9:30 AM</dd></div><div><dt>Location</dt><dd>Campus Centre</dd></div></dl>
+                </div>
+            </div>
+        </section>
+<section id="meal-lunch" class="view rb-shell" data-view hidden>
+            <a class="back-link" href="#discover">← Back to menu</a>
+            <div class="detail-grid">
+                <div class="meal-art" aria-hidden="true">🍚</div>
+                <div>
+                    <p class="eyebrow">Green Bowl Kitchen · Sample meal</p>
+                    <h1>Vegetable Fried Rice</h1>
+                    <p>Fried rice tossed with mixed vegetables.</p>
+                    <p class="price"><del>RM 12.00</del> RM 6.00 · 50% off</p>
+                    <dl><div><dt>Pickup</dt><dd>1:30–2:30 PM</dd></div><div><dt>Location</dt><dd>Food Court</dd></div></dl>
+                </div>
+            </div>
+        </section>
+<section id="meal-dinner" class="view rb-shell" data-view hidden>
+            <a class="back-link" href="#discover">← Back to menu</a>
+            <div class="detail-grid">
+                <div class="meal-art" aria-hidden="true">🍛</div>
+                <div>
+                    <p class="eyebrow">Evening Kitchen · Sample meal</p>
+                    <h1>Chicken Curry Rice</h1>
+                    <p>Chicken curry served with rice.</p>
+                    <p class="price"><del>RM 18.00</del> RM 7.20 · 60% off</p>
+                    <dl><div><dt>Pickup</dt><dd>7:00–8:00 PM</dd></div><div><dt>Location</dt><dd>Main Street</dd></div></dl>
+                </div>
+            </div>
+        </section>
+
+        <section id="impact" class="view rb-shell" data-view hidden>
+            <div class="view-intro">
+                <p class="eyebrow">Impact tracker</p>
+                <h1>Every Rescue Bite makes an impact.</h1>
+                <p>When a meal is collected, good food stays in the community, customers save money, and restaurants recover value.</p>
+                <p>Illustrative figures for the project prototype.</p>
+            </div>
+            <div class="impact-grid">
+                <article class="impact-card"><h2>Meals served</h2><strong>120</strong></article>
+                <article class="impact-card"><h2>Food saved</h2><strong>48 kg</strong></article>
+                <article class="impact-card"><h2>Estimated CO₂ avoided</h2><strong>120 kg</strong></article>
+                <article class="impact-card"><h2>Customer savings</h2><strong>RM 720</strong></article>
+                <article class="impact-card"><h2>Participating restaurants</h2><strong>3</strong></article>
+                <article class="impact-card"><h2>Total reservations</h2><strong>132</strong></article>
+                <article class="impact-card"><h2>Meals rescued this month</h2><strong>24</strong></article>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="rb-shell">
+            <span>ResQBite — Rescue Good Food. Reduce Waste. Save More.</span>
+            <nav aria-label="Footer navigation"><a href="#how-it-works">How it works</a><a href="#impact">Impact</a></nav>
+        </div>
+    </footer>
+</body>
+</html>
